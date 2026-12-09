@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.venv/
+vector_db/
+data/*.pdf
+__pycache__/
+*.py[cod]
